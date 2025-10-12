@@ -1,5 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
 
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
 body {
     background: #cbcaca;
     color: #333;
@@ -136,3 +143,51 @@ body {
     transition: transform .12s;
 }
 
+.summary {
+    flex: 0.8;
+    max-width: 320px;
+    background: #e6eaee;
+    padding: 20px;
+
+    border-radius: 10px;
+    align-self: flex-start;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.summary__title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.summary__row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.summary__divider {
+    margin: 12px 0;
+    border: 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.summary__row--total {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.summary__whatsapp-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+    background: #25d366;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: 12px;
+    transition: transform .12s, box-shadow .12s;
+}
