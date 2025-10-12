@@ -191,3 +191,121 @@ body {
     margin-top: 12px;
     transition: transform .12s, box-shadow .12s;
 }
+
+@media (max-width: 950px) {
+    .cart__container {
+        flex-direction: column;
+    }
+
+    .summary {
+        max-width: 100%;
+        order: 2;
+    }
+
+    .cart-items__container {
+        order: 1;
+    }
+
+    .cart-header {
+        display: none;
+    }
+
+    .cart-item {
+        grid-template-columns: 60px 1fr 1fr;
+        /* imagen | producto | controles */
+        grid-template-rows: auto auto;
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .cart-item__image {
+        grid-row: 1 / span 2;
+        align-self: center;
+    }
+
+    .cart-item__details {
+        grid-column: 2 / span 1;
+        grid-row: 1;
+    }
+
+    .cart-item__price {
+        grid-column: 3 / span 1;
+        grid-row: 1;
+        justify-self: end;
+        align-self: center;
+    }
+
+    .cart-item__quantity {
+        grid-column: 2 / span 1;
+        grid-row: 2;
+        justify-self: start;
+    }
+
+    .cart-item__total {
+        grid-column: 3 / span 1;
+        grid-row: 2;
+        justify-self: end;
+    }
+
+    .cart-item__remove {
+        grid-column: 1 / span 3;
+        grid-row: 3;
+        justify-self: end;
+        margin-top: 6px;
+        color: #d9534f;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 12px;
+    }
+
+    .search__input {
+        width: 140px;
+    }
+
+    .cart {
+        padding: 16px;
+    }
+
+    .quantity__btn {
+        padding: 6px 8px;
+    }
+
+    .summary {
+        padding: 14px;
+    }
+
+    .summary__whatsapp-btn {
+        padding: 10px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 12px;
+    }
+
+    .search__input {
+        width: 140px;
+    }
+
+    .cart {
+        padding: 16px;
+    }
+
+    .quantity__btn {
+        padding: 6px 8px;
+    }
+
+    .summary {
+        padding: 14px;
+    }
+
+    .summary__whatsapp-btn {
+        padding: 10px;
+        font-size: 15px;
+    }
+}
