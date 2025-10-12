@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Shopping Cart</title>
-    <link rel="stylesheet" href="/catalogo/cart/cart.css" />
+    <link rel="stylesheet" href="cart.css" />
   </head>
   <body>
     <main class="main__container">
@@ -23,7 +23,7 @@
               <span class="cart-header__cell"></span>
             </div>
 
-            <!-- Cart Item 1 -->
+            <!-- Cart Items -->
             <div class="cart-item">
               <img src="#" alt="Camiseta" class="cart-item__image" />
               <div class="cart-item__details">
@@ -39,7 +39,6 @@
               <button class="cart-item__remove">✖</button>
             </div>
 
-            <!-- Cart Item 2 -->
             <div class="cart-item">
               <img src="#" alt="Camisa Premium" class="cart-item__image" />
               <div class="cart-item__details">
@@ -55,7 +54,6 @@
               <button class="cart-item__remove">✖</button>
             </div>
 
-            <!-- Cart Item 3 -->
             <div class="cart-item">
               <img src="#" alt="Camisa Slim" class="cart-item__image" />
               <div class="cart-item__details">
@@ -78,25 +76,26 @@
 
             <div class="summary__row">
               <span>Subtotal:</span>
-              <span>$48.28</span>
+              <span id="summary-subtotal">$0.00</span>
             </div>
 
             <div class="summary__row">
               <span>Cantidad Total:</span>
-              <span>3</span>
+              <span id="summary-quantity">0</span>
             </div>
 
             <hr class="summary__divider" />
 
             <div class="summary__row summary__row--total">
               <strong>Total a Pagar:</strong>
-              <strong>$49.25</strong>
+              <strong id="summary-total">$0.00</strong>
             </div>
 
             <a
-              href="https://wa.me/593999999999?text=👋 Hola!%20Quiero%20realizar%20este%20pedido:%0A- Camiseta básica de algodón (1x $9.99)%0A- Camisa Casual Premium (1x $22.30)%0A- Camisa Casual Slim  (1x $15.99)%0A%0A💰 *Total:* $49.25%0A📦 Por favor confírmame la disponibilidad."
+              href="#"
               target="_blank"
               class="summary__whatsapp-btn"
+              id="send-whatsapp"
             >
               Realizar Pedido por WhatsApp
             </a>
@@ -104,5 +103,6 @@
         </div>
       </section>
     </main>
+    <script src="cart.js"></script>
   </body>
 </html>
