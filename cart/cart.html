@@ -4,16 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Shopping Cart</title>
-        <link rel="stylesheet" href="/catalogo/cart/cart.css" />
+    <link rel="stylesheet" href="/catalogo/cart/cart.css" />
   </head>
   <body>
-       <main class="main__container">
-        
+    <main class="main__container">
       <section class="cart">
         <h3 class="cart__title">Carrito de Compras</h3>
 
         <div class="cart__container">
           <div class="cart__items">
+            <!-- Column Headers -->
             <div class="cart-header">
               <span class="cart-header__cell cart-header__cell--img"></span>
               <span class="cart-header__cell">Producto</span>
@@ -23,6 +23,66 @@
               <span class="cart-header__cell"></span>
             </div>
 
+            <!-- Cart Item 1 -->
+            <div class="cart-item">
+              <img
+                src="#"
+                alt="Camiseta"
+                class="cart-item__image"
+              />
+              <div class="cart-item__details">
+                <p class="cart-item__name">Camiseta básica de algodón</p>
+              </div>
+              <p class="cart-item__price">$9.99</p>
+              <div class="cart-item__quantity">
+                <button class="quantity__btn">−</button>
+                <span class="quantity__value">1</span>
+                <button class="quantity__btn">+</button>
+              </div>
+              <p class="cart-item__total">$9.99</p>
+              <button class="cart-item__remove">✖</button>
+            </div>
+
+            <!-- Cart Item 2 -->
+            <div class="cart-item">
+              <img
+                src="#"
+                alt="Camisa Premium"
+                class="cart-item__image"
+              />
+              <div class="cart-item__details">
+                <p class="cart-item__name">Camisa Casual Premium</p>
+              </div>
+              <p class="cart-item__price">$22.30</p>
+              <div class="cart-item__quantity">
+                <button class="quantity__btn">−</button>
+                <span class="quantity__value">1</span>
+                <button class="quantity__btn">+</button>
+              </div>
+              <p class="cart-item__total">$22.30</p>
+              <button class="cart-item__remove">✖</button>
+            </div>
+
+            <!-- Cart Item 3 -->
+            <div class="cart-item">
+              <img
+                src="#"
+                alt="Camisa Slim"
+                class="cart-item__image"
+              />
+              <div class="cart-item__details">
+                <p class="cart-item__name">Camisa Casual Slim</p>
+              </div>
+              <p class="cart-item__price">$15.99</p>
+              <div class="cart-item__quantity">
+                <button class="quantity__btn">−</button>
+                <span class="quantity__value">1</span>
+                <button class="quantity__btn">+</button>
+              </div>
+              <p class="cart-item__total">$15.99</p>
+              <button class="cart-item__remove">✖</button>
+            </div>
+          </div>
         </div>
       </section>
     </main>
