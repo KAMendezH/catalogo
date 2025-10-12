@@ -121,6 +121,11 @@ body {
     transition: background .15s, transform .08s;
 }
 
+.quantity__btn:hover {
+    background: #dde3e9;
+    transform: translateY(-1px);
+}
+
 .quantity__value {
     min-width: 18px;
     text-align: center;
@@ -141,6 +146,10 @@ body {
     justify-self: center;
     align-self: center;
     transition: transform .12s;
+}
+
+.cart-item__remove:hover {
+    transform: scale(1.15);
 }
 
 .summary {
@@ -190,6 +199,11 @@ body {
     text-decoration: none;
     margin-top: 12px;
     transition: transform .12s, box-shadow .12s;
+}
+
+.summary__whatsapp-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(37, 211, 102, 0.18);
 }
 
 @media (max-width: 950px) {
