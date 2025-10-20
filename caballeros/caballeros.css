@@ -1,0 +1,129 @@
+body, html, *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100dvh;
+    width: 100%;
+    background-color: #000;
+}
+
+/* HEADER
+ */
+.caballeros__header{
+    background-color: #000;
+    color: #fff;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: solid 3px #ffffff;
+}
+/* HEADER ENLACES */
+.caballeros__header a{
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: .2rem;
+    border-bottom: solid 2px transparent;
+    transition: border-color .3s;
+    &:hover{
+        border-color: #fff;
+    }
+}
+/* HEADER ICONOS */
+.fa-solid{
+    font-size: clamp(.8rem, 1vw, 1rem);
+}
+/* HEADER TEXTO */
+.caballeros__nav__title{
+    font-size: clamp(.6rem, 1vw, .8rem);
+}
+
+
+
+/* MAIN */
+
+.caballeros__sectionName{
+    color: #fff;
+    text-align: center;
+    margin-top: .5rem;
+    font-size: clamp(1.6rem, 2vw, 1.8rem);
+}
+.caballeros__main__section{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+/* TARJETAS PRODUCTOS */
+.caballeros__cart{
+    background-color: #fff;
+    height: 300px;
+    width: clamp(220px, 225px , 240px);
+    border-radius: 5px;
+    padding: .3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: .2rem;
+}
+/* NOMBRE DEL PROCUDTO */
+.cart__name{
+    text-align: center;
+    font-size: clamp(1.2rem, 1vw, 1.4rem);
+    color: #313839;
+}
+/* CONTENEDOR DE IMAGEN */
+.cart__img__content{
+    width: 100%;
+    max-width: 150px;
+}
+/* IMAGEN */
+.cart__img{
+    max-width: 250px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* PRECIOO DEL PRODUCTO */
+.cart__price{
+    font-size: clamp(1.6rem, 2vw, 1.8rem);
+    color: #313839;
+}
+
+/* BOTÓN */
+.cart__button__a{
+    background-color: #38b6ff;
+    border: none;
+    color: #fff;
+    padding: .4rem .6rem;
+    border-radius: 3px;
+    cursor: pointer;
+    text-decoration: none;
+    &:hover{
+        background-color: #2f99d7;
+    }
+}
+
+/* AÑADIR AL CARRITO */
+.cart__add{
+    display: flex;
+    align-items: center;
+    gap: .3rem;
+    cursor: pointer;
+    font-size: clamp(.6rem, 1vw, .8rem);
+    color: #8b8c8c;
+    border-bottom: solid 2px #8b8c8c;
+    padding: 0 5px;
+}
